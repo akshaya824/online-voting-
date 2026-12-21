@@ -1,0 +1,13 @@
+{
+  "name": "online-voting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple online voting application",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

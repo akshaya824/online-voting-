@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ballot — Online Voting</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Ballot home">
+        <span class="brand-mark">B</span>
+        <span>Ballot</span>
+      </a>
+      <span id="statusBadge" class="status-badge">Loading...</span>
+    </header>
+
+    <main class="page">
+      <section class="intro">
+        <p class="eyebrow">Official election</p>
+        <h1 id="electionTitle">Loading election...</h1>
+        <p id="electionDescription" class="description"></p>
+      </section>
+
+      <div class="layout">
+        <section class="card vote-card">
+          <div class="card-heading">
+            <div>
+              <p class="step-label">Step 1 of 2</p>
+              <h2>Select a candidate</h2>
+            </div>
+            <span id="totalVotes" class="vote-count">0 votes</span>
+          </div>
+
+          <div id="candidateList" class="candidate-list"></div>
+
+          <label class="voter-field" for="voterId">
+            <span>Voter ID</span>
+            <input id="voterId" name="voterId" autocomplete="off" placeholder="Enter your voter ID" />
+          </label>
+
+          <button id="submitVote" class="primary-button" type="button">Cast vote</button>
+          <p id="message" class="message" role="alert"></p>
+        </section>
+
+        <aside class="card results-card">
+          <div class="card-heading">
+            <div>
+              <p class="step-label">Live results</p>
+              <h2>Election tally</h2>
+            </div>
+          </div>
+          <div id="results" class="results"></div>
+        </aside>
+      </div>
+    </main>
+
+    <footer>
+      <span>Secure ballot</span>
+      <span>•</span>
+      <span>One person, one vote</span>
+    </footer>
+    <script src="/app.js"></script>
+  </body>
+</html>
